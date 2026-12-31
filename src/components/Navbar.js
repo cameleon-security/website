@@ -11,7 +11,7 @@ export default function Navbar() {
     <>
       <header>
         <nav
-          class="
+          className="
           flex flex-wrap
           items-center
           justify-between
@@ -22,22 +22,22 @@ export default function Navbar() {
         "
         >
           <div className="mt-2 flex justify-center">
-            <img src={Logo} class="mx-auto" id="logo" alt="logo" />
+            <img src={Logo} className="mx-auto" id="logo" alt="CAMELEON Security Consulting" />
           </div>
 
           <svg
             xmlns="http://www.w3.org/2000/svg"
             id="menu-button"
             onClick={() => setNavbarOpen(!navbarOpen)}
-            class="h-6 w-6 cursor-pointer md:hidden block"
+            className="h-6 w-6 cursor-pointer md:hidden block"
             fill="none"
             viewBox="0 0 24 24"
             stroke="currentColor"
           >
             <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              strokeWidth="2"
               d="M4 6h16M4 12h16M4 18h16"
             />
           </svg>
@@ -50,7 +50,7 @@ export default function Navbar() {
             id="menu"
           >
             <ul
-              class="
+              className="
               pt-4
               text-base text-white
               md:flex
@@ -58,17 +58,17 @@ export default function Navbar() {
               md:pt-0"
             >
               <li>
-                <a class="md:p-4 py-2 block hover:text-purple-400" href="/">
-                  Home
+                <a className="md:p-4 py-2 block hover:text-purple-400" href="/">
+                  Accueil
                 </a>
               </li>
               <li>
-                <a class="md:p-4 py-2 block hover:text-purple-400" href="/contact">
+                <a className="md:p-4 py-2 block hover:text-purple-400" href="/contact">
                   Contact
                 </a>
               </li>
               <li>
-                <a class="md:p-4 py-2 mb-2 md:mb-0 block hover:text-purple-400" href="/services">
+                <a className="md:p-4 py-2 mb-2 md:mb-0 block hover:text-purple-400" href="/services">
                   Services
                 </a>
               </li>

@@ -1,3 +1,4 @@
+import useMounted from '../useMounted';
 import { React, useEffect } from "react";
 import "../css/PourquoiNous.css";
 import PourquoiNousImage from "../assets/pourquoinous.png";
@@ -6,6 +7,7 @@ import { InView, useInView } from "react-intersection-observer";
 import CountUp from "react-countup";
 
 export default function PourquoiNous() {
+  const mounted = useMounted();
   const { ref, inView } = useInView();
   const controls = useAnimation();
 
@@ -17,7 +19,7 @@ export default function PourquoiNous() {
 
   return (
     <div ref={ref}>
-      <div class="grid md:grid-cols-3">
+      <div className="grid md:grid-cols-3">
         <AnimatePresence>
           {InView && (
             <motion.div
@@ -28,26 +30,26 @@ export default function PourquoiNous() {
               variants={{
                 visible: { x: 0 },
               }}
-              class="flex justify-center md:justify-start items-center md:items-start md:col-span-1 mx-3"
+              className="flex justify-center md:justify-start items-center md:items-start md:col-span-1 mx-3"
             >
               <img
                 src={PourquoiNousImage}
                 id="PourquoiNousImage"
-                alt="pourquoi nous image"
-                class="mt-3 md:mb-4 md:mt-10"
+                alt="Enquêteur examinant un détail à la loupe"
+                className="mt-3 md:mb-4 md:mt-10"
               />
             </motion.div>
           )}
         </AnimatePresence>
-        <div class="md:col-span-2 mt-5">
+        <div className="md:col-span-2 mt-5">
           <h2 className="text-center text-black text-2xl md:text-3xl md:mt-8 font-bold">
             Pourquoi nous ?
           </h2>
           <p className="text-center mt-5 md:text-md text-l mx-6 mb-3 text-black">
-            <center>
+            <span className="block">
             <b>Bienvenue à l'agence de détectives privés Caméléon de Casablanca,
             Maroc !</b>
-            </center>
+            </span>
             Nous sommes une agence de détectives expérimentée et fiable
             opérant dans les zones de Casablanca et de la région. Chez Caméléon,
             nous sommes fiers de vous offrir les meilleurs services d'enquête
@@ -84,13 +86,13 @@ export default function PourquoiNous() {
       <div className="grid grid-cols-2 md:grid-cols-4 mx-3">
         <div className="bg-gray-200 text-center py-16">
           <p className="text-cameleon-primary text-5xl font-bold mb-2">
-            {inView ? <CountUp end={600} duration={4} /> : 0}
+            {inView ? <CountUp end={600} duration={4} /> : mounted ? 0 : 600}
           </p>
           <p className="text-black font-semibold text-xl">Affaires résolues</p>
         </div>
         <div className="bg-gray-300 text-center py-16">
           <p className="text-cameleon-primary text-5xl font-bold mb-2">
-            {inView ? <CountUp end={910000} duration={4} /> : 0}
+            {inView ? <CountUp end={910000} duration={4} /> : mounted ? 0 : 910000}
           </p>
           <p className="text-black font-semibold text-xl">
             heures de surveillance
@@ -98,13 +100,13 @@ export default function PourquoiNous() {
         </div>
         <div className="bg-gray-300 md:bg-gray-200 text-center py-16">
           <p className="text-cameleon-primary text-5xl font-bold mb-2">
-            {inView ? <CountUp end={670} duration={4} /> : 0}
+            {inView ? <CountUp end={670} duration={4} /> : mounted ? 0 : 670}
           </p>
           <p className="text-black font-semibold text-xl">Clients satisfais</p>
         </div>
         <div className="bg-gray-200 md:bg-gray-300 text-center py-16">
           <p className="text-cameleon-primary text-5xl font-bold mb-2">
-            {inView ? <CountUp end={30} duration={4} /> : 0}
+            {inView ? <CountUp end={30} duration={4} /> : mounted ? 0 : 30}
           </p>
           <p className="text-black font-semibold text-xl">
             Agents sur le terrain

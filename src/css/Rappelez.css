@@ -1,4 +1,4 @@
-#rappelez_badges{
+img.rappelez_badges{
     width: 100px;
     margin: auto;
     margin-top: 40px;
@@ -10,7 +10,7 @@
 }
 
 
-#rappelez_badges:hover{
+img.rappelez_badges:hover{
 
     transform: scale(1.1);
    

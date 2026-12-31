@@ -5,10 +5,9 @@ import Wallpaper3 from "../assets/wallpaper3.jpg";
 import "../css/Introduction.css";
 import { motion } from "framer-motion";
 
-import { FaSearch } from "react-icons/fa";
 
 export default function Introduction() {
-  const texts = ["Agence detective privée", "21 ans d'experience"];
+  const texts = ["Agence de détectives privés", "21 ans d'experience"];
   const subtitle1 = [
     "Le serieux et la garantie principe de l’agence",
     "Enquêtes et filatures, privées, indistruelles et commerciales.",
@@ -23,7 +22,6 @@ export default function Introduction() {
 
   const [isVisible, setIsVisible] = useState(true);
 
-  const [prevImage, setPrevImage] = useState(null);
 
   const images = [Wallpaper1, Wallpaper2, Wallpaper3];
   const [currentImage, setCurrentImage] = useState(0);
@@ -33,7 +31,7 @@ export default function Introduction() {
       setCurrentImage((currentImage + 1) % images.length);
     }, 6000);
     return () => clearInterval(intervalId);
-  }, [currentImage]);
+  }, [currentImage, images.length]);
 
   useEffect(() => {
     const intervalId = setInterval(() => {
@@ -45,7 +43,7 @@ export default function Introduction() {
     }, 5000);
 
     return () => clearInterval(intervalId);
-  }, []);
+  }, [texts.length]);
 
   useEffect(() => {
     const intervalId = setInterval(() => {
@@ -57,7 +55,7 @@ export default function Introduction() {
     }, 5000);
 
     return () => clearInterval(intervalId);
-  }, []);
+  }, [texts.length]);
 
   useEffect(() => {
     const intervalId = setInterval(() => {
@@ -69,7 +67,7 @@ export default function Introduction() {
     }, 5000);
 
     return () => clearInterval(intervalId);
-  }, []);
+  }, [texts.length]);
 
   return (
     <div id="investigation" className="relative h-screen">
@@ -88,12 +86,12 @@ export default function Introduction() {
           transition={{ duration: 1 }} // Set animation duration
         >
           <motion.hr />
-          <p
+          <h1
             id="title"
             className={`fadeText ${isVisible ? "fadeIn" : "fadeOut"}`}
           >
             {texts[visibleTextIndex]}
-          </p>
+          </h1>
           <p
             id="subtitle1"
             className={`fadeText ${isVisible ? "fadeIn" : "fadeOut"}`}

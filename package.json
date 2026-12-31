@@ -20,8 +20,10 @@
     "web-vitals": "^2.1.4"
   },
   "scripts": {
+    "prestart": "node scripts/generate-crawl-files.js development",
+    "prebuild": "node scripts/generate-crawl-files.js production",
     "start": "react-scripts start",
-    "build": "react-scripts build",
+    "build": "react-scripts build && node scripts/prerender.js",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
@@ -44,6 +46,10 @@
     ]
   },
   "devDependencies": {
+    "@babel/core": "7.21.0",
+    "@babel/plugin-transform-modules-commonjs": "7.21.2",
+    "@babel/preset-react": "7.18.6",
+    "jsdom": "16.7.0",
     "tailwindcss": "^3.2.7"
   }
 }
