@@ -15,7 +15,7 @@ export default function ContactPage() {
 const sendEmail = (e) => {
   e.preventDefault();
 
-  emailjs.sendForm('service_xm9mby2', 'template_k23ef8i', form.current, '4NwpVF6XLEgTNHohr')
+  emailjs.sendForm('service_ubpg8er', 'template_k23ef8i', form.current, '4NwpVF6XLEgTNHohr')
     .then((result) => {
       alert("Merci pour votre message, nous vous repondrons le plus tôt possible.");
       console.log(result.text);
