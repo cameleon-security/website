@@ -26,43 +26,35 @@ export default function ContactForm() {
     setSelectedOption(event.target.value);
   };
 
-  const handleSubmit = (event) => {
-    event.preventDefault();
-    if (selectedOption === "0") {
-      alert("Choisissez un service s'il vous plait ");
-      return;
-    }
-    // Submit the form data
-  };
 
   return (
     <div className="bg-form-color bg-opacity-50">
-      <div class="flex flex-col items-center">
+      <div className="flex flex-col items-center">
         <img
           src={Audit}
-          alt="Image"
+          alt=""
           id="formImage"
-          class="max-w-full h-auto mb-4 mt-10"
+          className="max-w-full h-auto mb-4 mt-10"
         />
-        <p id="formTitle" class="text-center text-black mt-2">
+        <h2 id="formTitle" className="text-center text-black mt-2">
           UNE QUESTION, UNE SOLUTION, UN DEVIS….
-        </p>
-        <p id="formSubTitle" class="text-center text-black mt-2">
+        </h2>
+        <p id="formSubTitle" className="text-center text-black mt-2">
           Pour nous contacter et pour avoir des réponses à vos questions,
           appelez-nous ou contactez-nous via notre formulaire.
         </p>
       </div>
-      <form class="shadow-md rounded px-8 pt-6 pb-8 mb-4" ref={form} onSubmit={sendEmail} action>
-        <div class="flex flex-wrap -mx-4 mb-4 ml-10 mr-10">
-          <div class="w-full md:w-1/2 px-4 mb-4 md:mb-0">
+      <form className="shadow-md rounded px-8 pt-6 pb-8 mb-4" ref={form} method="post" onSubmit={sendEmail}>
+        <div className="flex flex-wrap -mx-4 mb-4 ml-10 mr-10">
+          <div className="w-full md:w-1/2 px-4 mb-4 md:mb-0">
             <label
-              class="block text-gray-700 font-bold mb-2 text-center md:text-start"
-              for="field1"
+              className="block text-gray-700 font-bold mb-2 text-center md:text-start"
+              htmlFor="field1"
             >
               Nom
             </label>
             <input
-              class="appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
+              className="appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
               id="field1"
               type="text"
               placeholder="Enter Nom"
@@ -70,15 +62,15 @@ export default function ContactForm() {
               required
             />
           </div>
-          <div class="w-full md:w-1/2 px-4">
+          <div className="w-full md:w-1/2 px-4">
             <label
-              class="block text-gray-700 font-bold mb-2 text-center md:text-start"
-              for="field2"
+              className="block text-gray-700 font-bold mb-2 text-center md:text-start"
+              htmlFor="field2"
             >
               Email
             </label>
             <input
-              class="appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
+              className="appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
               id="field2"
               type="email"
               placeholder="Enter Email"
@@ -87,16 +79,16 @@ export default function ContactForm() {
             />
           </div>
         </div>
-        <div class="flex flex-wrap -mx-4 mb-4 ml-10 mr-10">
-          <div class="w-full md:w-1/2 px-4 mb-4 md:mb-0">
+        <div className="flex flex-wrap -mx-4 mb-4 ml-10 mr-10">
+          <div className="w-full md:w-1/2 px-4 mb-4 md:mb-0">
             <label
-              class="block text-gray-700 font-bold mb-2 text-center md:text-start"
-              for="field3"
+              className="block text-gray-700 font-bold mb-2 text-center md:text-start"
+              htmlFor="field3"
             >
               Téléphone
             </label>
             <input
-              class="appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
+              className="appearance-none border rounded w-full py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline"
               id="field3"
               type="text"
               pattern="[0-9]+"
@@ -105,15 +97,15 @@ export default function ContactForm() {
               name="phone"
             />
           </div>
-          <div class="w-full md:w-1/2 px-4">
+          <div className="w-full md:w-1/2 px-4">
             <label
-              class="block text-gray-700 font-bold mb-2 text-center md:text-start"
-              for="field4"
+              className="block text-gray-700 font-bold mb-2 text-center md:text-start"
+              htmlFor="field4"
             >
               Service
             </label>
             <select
-              class="appearance-none border rounded py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline w-full"
+              className="appearance-none border rounded py-2 px-3 text-gray-700 leading-tight focus:outline-none focus:shadow-outline w-full"
               id="field4"
               value={selectedOption}
               onChange={handleOptionChange}
@@ -132,9 +124,9 @@ export default function ContactForm() {
             </select>
           </div>
         </div>
-        <div class="flex justify-center">
+        <div className="flex justify-center">
           <input
-            class="bg-cameleon-primary bg-opacity-40 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline mt-4"
+            className="bg-cameleon-primary bg-opacity-40 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded focus:outline-none focus:shadow-outline mt-4"
             type="submit"
             value="Validé"
           />

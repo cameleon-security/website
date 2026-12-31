@@ -11,7 +11,7 @@
 
 }
 
-#badges{
+img.badges{
 
     width: 100px;
     margin: auto;
@@ -24,7 +24,7 @@
 
 }
 
-#badges:hover{
+img.badges:hover{
 
      transform: scale(1.1);
     

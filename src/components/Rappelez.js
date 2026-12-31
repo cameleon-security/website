@@ -14,9 +14,8 @@ export default function Rappelez() {
         <div>
           <img
             src={Recompense}
-            alt="Image recompence"
-            id="rappelez_badges"
-            class="mt-3 md:mt-10"
+            alt=""
+            className="rappelez_badges mt-3 md:mt-10"
           />
           <p className="mt-3 text-center text-black text-sm md:text-lg font-bold">
             21 ANS D 'EXPÉRIENCE
@@ -30,9 +29,8 @@ export default function Rappelez() {
           {" "}
           <img
             src={Agent}
-            alt="Image agent"
-            id="rappelez_badges"
-            class="mt-3 md:mb-4 md:mt-10"
+            alt=""
+            className="rappelez_badges mt-3 md:mb-4 md:mt-10"
           />
           <p className="mt-3 text-center text-black text-sm md:text-lg font-bold">
             7/7
@@ -46,9 +44,8 @@ export default function Rappelez() {
           {" "}
           <img
             src={Graphique}
-            alt="Image graphique"
-            id="rappelez_badges"
-            class="mt-3 md:mb-4 md:mt-10"
+            alt=""
+            className="rappelez_badges mt-3 md:mb-4 md:mt-10"
           />
           <p className="mt-3 text-center text-black text-sm md:text-lg font-bold">
             DEVIS GRATUIT

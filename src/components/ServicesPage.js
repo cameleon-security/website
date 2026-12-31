@@ -4,15 +4,15 @@ import Contact from "./Contact";
 export default function ServicesPage() {
   return (
     <div className="bg-white items-center">
-      <div class="flex flex-col items-center bg-form-color py-10 bg-opacity-50">
-        <p class="text-center text-3xl text-black font-bold">SERVICES</p>
+      <div className="flex flex-col items-center bg-form-color py-10 bg-opacity-50">
+        <h1 className="text-center text-3xl text-black font-bold">SERVICES</h1>
       </div>
       <div className="my-10 mx-4">
         <div>
-          <p class=" text-2xl text-black font-semibold mt-3">
+          <h2 className=" text-2xl text-black font-semibold mt-3">
             SERVICES AUX PARTICULIERS
-          </p>
-          <p class="text-lg text-black mt-3">
+          </h2>
+          <p className="text-lg text-black mt-3">
             ✓ Surveillances Adultère <br />
             ✓ Surveillances Affaire conjugale <br />
             ✓ Surveillances Contrôle emploi du temps <br />
@@ -24,10 +24,10 @@ export default function ServicesPage() {
           </p>
         </div>
         <div>
-          <p class="text-2xl text-black font-semibold mt-6">
+          <h2 className="text-2xl text-black font-semibold mt-6">
             DÉPARTEMENT PROFESSIONNEL
-          </p>
-          <p class="text-lg text-black mt-3">
+          </h2>
+          <p className="text-lg text-black mt-3">
             ✓ Surveillances Vérification de la légitimité / de l’arrêt de
             travail/Affaire prud’hommale <br />
             ✓ Surveillances Concurrence déloyale / Détournement / vol de

@@ -15,3 +15,9 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+/* Keep animated sections readable until React takes over, even without JS. */
+#root[data-static] [style*="transform:"],
+#root[data-static] [style*="opacity:0"] {
+  transform: none !important;
+  opacity: 1 !important;
+}

@@ -21,9 +21,9 @@ function MissionsPart() {
     <div ref={ref} className="mt-8">
       <div
         id="textMissions"
-        class="bg-form-color bg-opacity-50 grid md:grid-cols-3"
+        className="bg-form-color bg-opacity-50 grid md:grid-cols-3"
       >
-        <div class="md:col-span-2">
+        <div className="md:col-span-2">
           <h2 className="text-center text-black text-2xl md:text-3xl mt-8 font-bold">
             Notre Mission ( DÉTECTIVE PRIVÉ )
           </h2>
@@ -40,9 +40,8 @@ function MissionsPart() {
             <div>
               <img
                 src={Recompense}
-                alt="Image"
-                id="badges"
-                class="mt-3 md:mt-10"
+                alt=""
+                className="badges mt-3 md:mt-10"
               />
               <p className="mt-3 text-center text-black text-sm md:text-lg font-bold">
                 21 ANS D 'EXPÉRIENCE
@@ -56,9 +55,8 @@ function MissionsPart() {
               {" "}
               <img
                 src={Agent}
-                alt="Image"
-                id="badges"
-                class="mt-3 md:mb-4 md:mt-10"
+                alt=""
+                className="badges mt-3 md:mb-4 md:mt-10"
               />
               <p className="mt-3 text-center text-black text-sm md:text-lg font-bold">
                 7/7
@@ -72,9 +70,8 @@ function MissionsPart() {
               {" "}
               <img
                 src={Graphique}
-                alt="Image"
-                id="badges"
-                class="mt-3 md:mb-4 md:mt-10"
+                alt=""
+                className="badges mt-3 md:mb-4 md:mt-10"
               />
               <p className="mt-3 text-center text-black text-sm md:text-lg font-bold">
                 DEVIS GRATUIT
@@ -96,13 +93,13 @@ function MissionsPart() {
               variants={{
                 visible: { opacity: 1 },
               }}
-              class="md:col-span-1 mt-20 hidden md:block"
+              className="md:col-span-1 mt-20 hidden md:block"
             >
               <img
                 src={Image}
                 id="missionsImage"
-                alt="Image"
-                class="mt-3 md:mb-4 md:mt-10"
+                alt="Loupe sur le mot investigation"
+                className="mt-3 md:mb-4 md:mt-10"
               />
             </motion.div>
           )}

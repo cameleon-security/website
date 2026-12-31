@@ -1,4 +1,4 @@
-#services{
+.services{
 
     width: 400px;
     height: 300px;
@@ -7,6 +7,6 @@
 
 }
 
-#services:hover {
+.services:hover {
     transform: scale(1.05);
  }

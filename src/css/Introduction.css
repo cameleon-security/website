@@ -23,6 +23,7 @@ margin-top: 3%;
 #investigation{
 
   height: 520px;
+  overflow-x: clip;
 
 }
 

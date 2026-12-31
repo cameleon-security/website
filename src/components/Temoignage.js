@@ -42,21 +42,21 @@ export default function Temoignage() {
       }, 1000);
     }, 8000);
     return () => clearInterval(intervalId);
-  }, [onClickBack, onClickNext]);
+  }, [texts.length, visibleTextIndex]);
 
   return (
     <div id="temoignage" className="bg-form-color bg-opacity-50">
-      <div class="flex flex-col px-2 md:px-20">
+      <div className="flex flex-col px-2 md:px-20">
         <center>
           <img
             src={TemoignageImage}
-            alt="Image"
+            alt=""
             id="temoignageImage"
-            class="max-w-full h-auto mb-4 mt-10"
+            className="max-w-full h-auto mb-4 mt-10"
           />
-          <p class="text-center text-2xl font-bold text-black mt-2 mb-10">
+          <h2 className="text-center text-2xl font-bold text-black mt-2 mb-10">
             Témoignages
-          </p>
+          </h2>
         </center>
         <p
           className={`flex-grow fadeText ${
@@ -65,11 +65,11 @@ export default function Temoignage() {
         >
           {texts[visibleTextIndex]}
         </p>
-        <div class="flex gap-2 my-10 justify-end mt-20 ">
-          <button onClick={onClickBack}>
+        <div className="flex gap-2 my-10 justify-end mt-20 ">
+          <button aria-label="Témoignage précédent" onClick={onClickBack}>
             <FaArrowAltCircleLeft color="black" size="2.5em" />
           </button>
-          <button onClick={onClickNext}>
+          <button aria-label="Témoignage suivant" onClick={onClickNext}>
             <FaArrowAltCircleRight color="black" size="2.5em" />
           </button>
         </div>
